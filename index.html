@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#064e3b">
+<title>Nikah Sénégal | Le mariage dans le halal</title>
+<meta name="description" content="Nikah Sénégal, plateforme dédiée à l'accompagnement du mariage halal, aux familles et à la spiritualité musulmane.">
+<style>
+:root {
+ --green:#064e3b;
+ --green2:#087653;
+ --gold:#c9a44c;
+ --cream:#faf8f0;
+ --white:#fff;
+ --ink:#18342b;
+ --muted:#68776f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+button,input,select,textarea{font:inherit}
+button,a{cursor:pointer}
+a{text-decoration:none;color:inherit}
+header{background:var(--green);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #0002}
+.nav{max-width:1150px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-size:21px;font-weight:800;color:#f3d68b}
+.brand small{display:block;font-size:10px;font-weight:400;color:white;letter-spacing:2px}
+nav{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+nav a{font-size:13px;color:white}
+nav a:hover{color:#f3d68b}
+.menu{display:none;background:none;border:1px solid #ffffff70;color:white;border-radius:7px;padding:6px 10px}
+.hero{background:linear-gradient(125deg,#043c2d,#087653);color:white;text-align:center;padding:85px 20px 90px}
+.hero .arabic{font-size:27px;color:#f1d58b;margin-bottom:20px}
+.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.2;margin-bottom:18px}
+.hero p{max-width:680px;margin:0 auto 27px;color:#e5eee9}
+.btn{display:inline-block;border:0;border-radius:8px;padding:12px 20px;font-weight:bold;background:var(--gold);color:#19372b}
+.btn:hover{filter:brightness(1.08)}
+.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.container{max-width:1100px;margin:auto;padding:55px 20px}
+.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:29px;color:var(--green)}
+.section-title p{color:var(--muted);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid #e9e7db;border-radius:14px;padding:23px;box-shadow:0 5px 18px #1231}
+.card h3{color:var(--green);margin:8px 0}
+.symbol{font-size:30px}
+.card p{color:var(--muted);font-size:14px}
+.band{background:#e9f0e9}
+.panel{background:white;padding:25px;border-radius:14px;border:1px solid #e7e5d9}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-size:13px;font-weight:bold;margin-bottom:5px}
+input,select,textarea{width:100%;padding:11px;border:1px solid #d6ddd7;border-radius:7px;background:white;color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+.field{margin-bottom:14px}
+.full{grid-column:1/-1}
+.note{font-size:12px;color:var(--muted);margin-top:10px}
+.profile{border-top:3px solid var(--gold)}
+.tag{display:inline-block;background:#eaf3ed;color:var(--green);padding:4px 9px;border-radius:20px;font-size:11px;margin:5px 3px 0 0}
+.verse{font-size:22px;color:var(--green);text-align:right;line-height:2;margin:15px 0}
+.reference{color:var(--gold);font-weight:bold;font-size:13px}
+.hidden{display:none!important}
+.notice{background:#fff5d9;padding:13px;border-radius:8px;color:#614b19;font-size:13px;margin-bottom:17px}
+footer{background:#052f24;color:white;padding:35px 20px;text-align:center}
+footer p{font-size:13px;color:#d5e3db;margin:8px}
+footer a{color:#f3d68b}
+#message{margin-top:12px;font-size:14px;color:var(--green);font-weight:bold}
+@media(max-width:760px){
+ .menu{display:block}
+ nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--green);padding:18px;flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}
+ .form-grid{grid-template-columns:1fr}
+ .hero{padding:65px 18px}
+ .container{padding:40px 17px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="nav">
+  <a class="brand" href="#accueil">NIKAH SÉNÉGAL
+   <small>UNION • FOI • RESPONSABILITÉ</small>
+  </a>
+  <button class="menu" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+  <nav id="navigation">
+   <a href="#accueil">Accueil</a>
+   <a href="#apropos">À propos</a>
+   <a href="#profils">Profils</a>
+   <a href="#familles">Familles</a>
+   <a href="#coran">Coran & Sunna</a>
+   <a href="#couple">Couple halal</a>
+   <a href="#inscription">Inscription</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+ <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+ <h1>Le mariage, dans le respect du halal</h1>
+ <p>Bienvenue sur Nikah Sénégal, un espace dédié aux personnes qui souhaitent construire un projet de mariage fondé sur la foi, le respect, la responsabilité et l'accompagnement familial.</p>
+ <div class="actions">
+  <a class="btn" href="#inscription">Créer mon profil</a>
+  <a class="btn btn-outline" href="#apropos">Découvrir la plateforme</a>
+ </div>
+</section>
+
+<section class="container" id="apropos">
+ <div class="section-title">
+  <h2>Bienvenue sur Nikah Sénégal</h2>
+  <p>Une démarche sérieuse, respectueuse et responsable.</p>
+ </div>
+ <div class="grid">
+  <article class="card"><div class="symbol">🤝</div><h3>Respect mutuel</h3><p>Favoriser des échanges dignes, honnêtes et respectueux des valeurs islamiques.</p></article>
+  <article class="card"><div class="symbol">👨‍👩‍👧</div><h3>Place des familles</h3><p>Encourager l'implication des familles et des représentants dans la démarche matrimoniale.</p></article>
+  <article class="card"><div class="symbol">🕌</div><h3>Foi et spiritualité</h3><p>Apprendre et réfléchir aux responsabilités du mariage à la lumière des enseignements islamiques.</p></article>
+ </div>
+</section>
+
+<section class="band" id="profils">
+ <div class="container">
+  <div class="section-title">
+   <h2>Espace des profils</h2>
+   <p>Présentation du fonctionnement de la mise en relation.</p>
+  </div>
+  <div class="notice">Les profils ci-dessous sont des exemples fictifs de démonstration, pas des personnes inscrites. Aucune mise en relation réelle n'est encore activée.</div>
+  <div class="panel">
+   <div class="form-grid">
+    <div class="field"><label for="genderFilter">Rechercher un profil</label>
+     <select id="genderFilter"><option value="all">Tous les exemples</option><option value="femme">Profil féminin</option><option value="homme">Profil masculin</option></select>
+    </div>
+    <div class="field"><label for="regionFilter">Région</label>
+     <select id="regionFilter"><option value="all">Toutes les régions</option><option>Dakar</option><option>Thiès</option><option>Diourbel</option><option>Kaolack</option><option>Saint-Louis</option><option>Tambacounda</option></select>
+    </div>
+   </div>
+   <div id="profiles" class="grid">
+    <article class="card profile" data-gender="homme" data-region="Dakar"><div class="symbol">👤</div><h3>Profil exemple A</h3><span class="tag">Homme</span><span class="tag">Dakar</span><p>Présentation fictive d'une personne souhaitant un mariage sérieux.</p></article>
+    <article class="card profile" data-gender="femme" data-region="Thiès"><div class="symbol">👤</div><h3>Profil exemple B</h3><span class="tag">Femme</span><span class="tag">Thiès</span><p>Présentation fictive d'une personne souhaitant un mariage sérieux.</p></article>
+    <article class="card profile" data-gender="homme" data-region="Diourbel"><div class="symbol">👤</div><h3>Profil exemple C</h3><span class="tag">Homme</span><span class="tag">Diourbel</span><p>Présentation fictive d'une personne souhaitant un mariage sérieux.</p></article>
+   </div>
+   <p id="noProfiles" class="note hidden">Aucun exemple ne correspond à cette recherche.</p>
+  </div>
+ </div>
+</section>
+
+<section class="container" id="familles">
+ <div class="section-title">
+  <h2>Espace familles</h2>
+  <p>Le mariage est aussi un engagement accompagné et réfléchi.</p>
+ </div>
+ <div class="grid">
+  <article class="card"><div class="symbol">👪</div><h3>Accompagnement</h3><p>Encourager les familles à participer aux démarches avec sagesse et bienveillance.</p></article>
+  <article class="card"><div class="symbol">📋</div><h3>Projet matrimonial</h3><p>Prendre le temps de discuter des valeurs, des attentes et des responsabilités.</p></article>
+  <article class="card"><div class="symbol">🛡️</div><h3>Protection</h3><p>Respecter la vie privée et la dignité de chaque personne. Ne jamais publier les coordonnées d'une personne sans son accord.</p></article>
+ </div>
+</section>
+
+<section class="band" id="coran">
+ <div class="container">
+  <div class="section-title"><h2>Coran et Sunna</h2><p>Quelques enseignements sur le mariage.</p></div>
+  <article class="card">
+   <span class="reference">SOURATE AR-RÛM — 30:21</span>
+   <div class="verse" dir="rtl" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+   <p>« Et parmi Ses signes, Il a créé de vous, pour vous, des épouses pour que vous viviez en tranquillité avec elles et Il a mis entre vous de l'affection et de la bonté. »</p>
+  </article>
+  <article class="card" style="margin-top:17px">
+   <span class="reference">SOURATE AN-NÛR — 24:32</span>
+   <div class="verse" dir="rtl" lang="ar">وَأَنكِحُوا الْأَيَامَىٰ مِنكُمْ وَالصَّالِحِينَ مِنْ عِبَادِكُمْ وَإِمَائِكُمْ</div>
+   <p>« Mariez les célibataires d'entre vous... » (début du verset, traduction du sens).</p>
+  </article>
+  <article class="card" style="margin-top:17px">
+   <span class="reference">HADITH — SAHIH AL-BOUKHARI, 5066</span>
+   <h3>Le mariage et la responsabilité</h3>
+   <p>Le Prophète ﷺ a encouragé les jeunes qui en ont la capacité à se marier, et a recommandé le jeûne à ceux qui ne le peuvent pas encore.</p>
+   <p class="note">Référence à vérifier dans l'édition et la numérotation utilisées. Les textes religieux doivent être présentés avec leurs références et traductions vérifiées.</p>
+  </article>
+ </div>
+</section>
+
+<section class="container" id="couple">
+ <div class="section-title"><h2>Construire une vie conjugale halal</h2><p>Des repères pour préparer une union équilibrée.</p></div>
+ <div class="grid">
+  <article class="card"><div class="symbol">❤️</div><h3>Amour et miséricorde</h3><p>Entretenir la tendresse, la patience et le respect dans la vie conjugale.</p></article>
+  <article class="card"><div class="symbol">🗣️</div><h3>Communication</h3><p>Dialoguer honnêtement et apprendre à résoudre les désaccords sans violence.</p></article>
+  <article class="card"><div class="symbol">📖</div><h3>Spiritualité à deux</h3><p>Encourager la prière, les invocations, la lecture du Coran et les bonnes actions.</p></article>
+  <article class="card"><div class="symbol">⚖️</div><h3>Droits et devoirs</h3><p>Étudier les responsabilités réciproques et les questions de justice dans le mariage.</p></article>
+ </div>
+</section>
+
+<section class="band" id="inscription">
+ <div class="container">
+  <div class="section-title"><h2>Rejoindre Nikah Sénégal</h2><p>Préparer une démarche matrimoniale sérieuse.</p></div>
+  <div class="panel">
+   <div class="notice">Formulaire de démonstration : il ne crée pas encore de compte et ne transmet aucune donnée. Ne saisis pas de numéro privé ni de mot de passe ici.</div>
+   <form id="signupForm">
+    <div class="form-grid">
+     <div class="field"><label for="firstName">Prénom (exemple)</label><input id="firstName" required maxlength="40" placeholder="Ton prénom"></div>
+     <div class="field"><label for="gender">Genre</label><select id="gender" required><option value="">Choisir</option><option>Homme</option><option>Femme</option></select></div>
+     <div class="field"><label for="age">Âge</label><input id="age" type="number" min="18" max="100" required placeholder="18 ans minimum"></div>
+     <div class="field"><label for="region">Région</label><select id="region" required><option value="">Choisir</option><option>Dakar</option><option>Diourbel</option><option>Fatick</option><option>Kaffrine</option><option>Kaolack</option><option>Kédougou</option><option>Kolda</option><option>Louga</option><option>Matam</option><option>Saint-Louis</option><option>Sédhiou</option><option>Tambacounda</option><option>Thiès</option><option>Ziguinchor</option></select></div>
+     <div class="field full"><label for="project">Ton projet</label><select id="project" required><option value="">Choisir</option><option>Je souhaite me marier</option><option>Je souhaite accompagner un membre de ma famille</option></select></div>
+     <div class="field full"><label><input id="consent" type="checkbox" required style="width:auto"> J'accepte les conditions de confidentialité et comprends qu'il s'agit d'une démonstration.</label></div>
+    </div>
+    <button class="btn" type="submit">Tester le formulaire</button>
+    <div id="message" role="status" aria-live="polite"></div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section class="container" id="confidentialite">
+ <div class="section-title"><h2>Confidentialité et sécurité</h2></div>
+ <div class="card">
+  <p>La sécurité des membres est essentielle. Une future version devra intégrer des comptes vérifiés, des autorisations d'accès, une modération, la suppression des comptes, le signalement des abus et une politique de confidentialité complète.</p>
+  <p style="margin-top:10px">Nikah Sénégal ne garantit pas l'identité ou le comportement des personnes. Chaque membre devra faire preuve de prudence et impliquer sa famille dans les démarches.</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <h2 style="color:#f3d68b">Nikah Sénégal</h2>
+ <p>Un projet de mariage fondé sur la foi, le respect et la responsabilité.</p>
+ <p><a href="#confidentialite">Confidentialité</a> · <a href="#couple">Conseils conjugaux</a> · <a href="#coran">Coran et Sunna</a></p>
+ <p>© <span id="year"></span> Nikah Sénégal. Tous droits réservés.</p>
+</footer>
+
+<script>
+const menuBtn=document.getElementById("menuBtn");
+const nav=document.getElementById("navigation");
+
+menuBtn.addEventListener("click",()=>{
+ nav.classList.toggle("open");
+ menuBtn.setAttribute("aria-expanded",nav.classList.contains("open"));
+});
+
+nav.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>nav.classList.remove("open"));
+});
+
+function filterProfiles(){
+ const gender=document.getElementById("genderFilter").value;
+ const region=document.getElementById("regionFilter").value;
+ const cards=document.querySelectorAll("#profiles .profile");
+ let visible=0;
+ cards.forEach(card=>{
+  const matchGender=gender==="all"||card.dataset.gender===gender;
+  const matchRegion=region==="all"||card.dataset.region===region;
+  card.classList.toggle("hidden",!(matchGender&&matchRegion));
+  if(matchGender&&matchRegion)visible++;
+ });
+ document.getElementById("noProfiles").classList.toggle("hidden",visible!==0);
+}
+document.getElementById("genderFilter").addEventListener("change",filterProfiles);
+document.getElementById("regionFilter").addEventListener("change",filterProfiles);
+
+document.getElementById("signupForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ const age=Number(document.getElementById("age").value);
+ const message=document.getElementById("message");
+ if(age<18){
+  message.textContent="L'inscription est réservée aux personnes majeures.";
+  return;
+ }
+ message.textContent="Formulaire testé avec succès ! Aucun compte n'a été créé. La connexion à la base de données sera ajoutée dans la prochaine étape.";
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+  </html>
+   
