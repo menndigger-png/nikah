@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#064e3b">
+<title>Nikah Sénégal | Foi et mariage halal</title>
+<meta name="description" content="Nikah Sénégal : Coran, récitations, hadiths, conseils islamiques et accompagnement au mariage halal.">
+
+<style>
+:root{
+--green:#064e3b;--deep:#032b21;--gold:#d5b15b;
+--cream:#faf8f1;--white:#fff;--text:#20382e;
+--muted:#718078;--line:#e5e9e3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);
+font-family:Arial,sans-serif;line-height:1.65}
+button,input,select{font:inherit}
+button{cursor:pointer}
+header{background:var(--deep);color:white;position:sticky;
+top:0;z-index:20;box-shadow:0 3px 15px #0002}
+.nav{max-width:1150px;margin:auto;padding:13px 18px;
+display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:20px;font-weight:bold;color:var(--gold)}
+.logo small{display:block;font-size:10px;color:white;letter-spacing:2px}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:12px}
+nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;color:white;border:1px solid #aaa;padding:7px}
+.hero{background:linear-gradient(130deg,#032b21,#087653);
+color:white;text-align:center;padding:75px 20px}
+.hero .arabic{font-size:29px;color:var(--gold);margin-bottom:15px}
+.hero h1{font-size:clamp(30px,6vw,49px);line-height:1.2}
+.hero p{max-width:680px;margin:15px auto 25px;color:#e0eee7}
+.btn{border:0;border-radius:8px;padding:11px 17px;
+background:var(--gold);color:var(--deep);font-weight:bold}
+.btn.secondary{background:white;color:var(--green);border:1px solid var(--line)}
+.container{max-width:1100px;margin:auto;padding:45px 18px}
+.section-title{text-align:center;margin-bottom:25px}
+.section-title h2{color:var(--green);font-size:28px;margin-bottom:4px}
+.section-title p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card,.panel{background:white;padding:21px;border:1px solid var(--line);
+border-radius:13px;box-shadow:0 4px 14px #1231}
+.card h3{color:var(--green);margin:7px 0}
+.card p{color:var(--muted);font-size:14px}
+.symbol{font-size:28px}
+.band{background:#eaf0e9}
+a{color:var(--green)}
+input,select{width:100%;padding:12px;border:1px solid #d5ded6;
+border-radius:8px;background:white;margin:5px 0 12px}
+label{font-size:13px;font-weight:bold}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1}
+#surahList{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:9px;margin-top:18px}
+.surah-btn{text-align:left;border:1px solid var(--line);border-radius:9px;
+background:white;padding:11px;color:var(--text)}
+.surah-btn:hover,.surah-btn.active{border-color:var(--gold);background:#fff9e9}
+.surah-btn strong{color:var(--green)}
+.surah-btn small{display:block;color:var(--muted)}
+#reader{margin-top:22px}
+.ayah{border-bottom:1px solid var(--line);padding:18px 5px}
+.ayah-number{font-size:12px;color:#9b782b;font-weight:bold}
+.arabic-text{font-size:25px;line-height:2.1;text-align:right;
+direction:rtl;margin:10px 0;color:var(--green)}
+.translation{font-size:14px;line-height:1.8}
+.play{border:0;border-radius:7px;background:var(--green);
+color:white;padding:7px 12px;margin-top:8px}
+.status{font-size:13px;color:var(--muted);margin:10px 0}
+.notice{padding:13px;background:#fff4d7;color:#65501d;border-radius:8px;
+font-size:13px;margin-bottom:15px}
+.hadith{border-left:4px solid var(--gold)}
+.tag{font-size:11px;background:#e9f1eb;color:var(--green);
+padding:4px 8px;border-radius:20px}
+footer{background:var(--deep);color:white;text-align:center;padding:32px 18px}
+footer p{font-size:13px;color:#d3e0d8}
+footer a{color:var(--gold)}
+.hidden{display:none!important}
+@media(max-width:760px){
+.menu{display:block}
+nav{display:none;position:absolute;top:60px;left:0;right:0;
+background:var(--deep);padding:18px;flex-direction:column}
+nav.open{display:flex}
+.hero{padding:55px 16px}
+.container{padding:35px 15px}
+}
+</style>
+</head>
+
+<body>
+<header>
+ <div class="nav">
+  <a class="logo" href="#accueil" style="text-decoration:none">
+   NIKAH SÉNÉGAL
+   <small>FOI • MARIAGE • FAMILLE</small>
+  </a>
+  <button class="menu" id="menu">☰</button>
+  <nav id="nav">
+   <a href="#accueil">Accueil</a>
+   <a href="#coran">Coran</a>
+   <a href="#hadiths">Hadiths</a>
+   <a href="#conseils">Conseils</a>
+   <a href="#invocations">Invocations</a>
+   <a href="#mariage">Mariage</a>
+   <a href="#familles">Familles</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+ <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+ <h1>Construisons un mariage dans le halal</h1>
+ <p>Une plateforme consacrée à la préparation au mariage, à la connaissance du Coran et de la Sunna, à la famille et à la spiritualité.</p>
+ <div class="row" style="justify-content:center">
+  <a class="btn" href="#coran" style="text-decoration:none">Lire le Coran</a>
+  <a class="btn secondary" href="#mariage" style="text-decoration:none">Découvrir le mariage halal</a>
+ </div>
+</section>
+
+<section class="container">
+ <div class="section-title">
+  <h2>Bienvenue sur Nikah Sénégal</h2>
+  <p>Foi, respect, engagement et responsabilité.</p>
+ </div>
+ <div class="grid">
+  <article class="card"><div class="symbol">📖</div><h3>Le Coran</h3><p>Accéder aux 114 sourates, aux traductions françaises et aux récitations audio.</p></article>
+  <article class="card"><div class="symbol">🕌</div><h3>La Sunna</h3><p>Découvrir des hadiths référencés et des enseignements prophétiques.</p></article>
+  <article class="card"><div class="symbol">💍</div><h3>Le mariage</h3><p>Se préparer à une union fondée sur la foi, la confiance et la responsabilité.</p></article>
+  <article class="card"><div class="symbol">👨‍👩‍👧</div><h3>La famille</h3><p>Accorder une place importante à l'accompagnement familial.</p></article>
+ </div>
+</section>
+
+<section class="band" id="coran">
+ <div class="container">
+  <div class="section-title">
+   <h2>📖 Le Saint Coran</h2>
+   <p>114 sourates • Arabe • Traduction française • Audio</p>
+  </div>
+  <div class="panel">
+   <div class="notice">Les textes et les récitations sont chargés depuis AlQuran Cloud. Une connexion Internet est nécessaire. La traduction française est celle de Muhammad Hamidullah.</div>
+   <label for="searchSurah">Rechercher une sourate</label>
+   <input id="searchSurah" placeholder="Ex. Al-Fatiha, Al-Baqara, 2...">
+   <div id="quranStatus" class="status">Chargement des 114 sourates...</div>
+   <div id="surahList"></div>
+   <div id="reader"></div>
+   <audio id="audio" controls style="width:100%;margin-top:15px"></audio>
+   <div id="audioStatus" class="status">Choisis un verset pour écouter sa récitation.</div>
+  </div>
+ </div>
+</section>
+
+<section class="container" id="hadiths">
+ <div class="section-title">
+  <h2>📚 Hadiths et Sunna</h2>
+  <p>Des enseignements avec références pour approfondir sa connaissance.</p>
+ </div>
+ <div class="notice">Les passages ci-dessous présentent le sens des enseignements, et non une édition intégrale des recueils. Consulte les références pour vérifier le texte et sa traduction.</div>
+ <div class="grid">
+  <article class="card hadith">
+   <span class="tag">Sahih Al-Bukhari 5066</span>
+   <h3>Le mariage et la chasteté</h3>
+   <p>Le Prophète ﷺ encourage les jeunes qui en ont la capacité à se marier et recommande le jeûne à ceux qui ne le peuvent pas.</p>
+  </article>
+  <article class="card hadith">
+   <span class="tag">Sahih Muslim 1469</span>
+   <h3>Bien traiter son épouse</h3>
+   <p>Le croyant ne doit pas détester son épouse pour un seul de ses traits : s'il désapprouve un aspect, il peut en apprécier un autre.</p>
+  </article>
+  <article class="card hadith">
+   <span class="tag">Jami at-Tirmidhi 1162</span>
+   <h3>Le bon comportement</h3>
+   <p>Le meilleur des croyants dans la foi est celui qui possède le meilleur comportement, et les meilleurs sont ceux qui traitent le mieux leurs femmes.</p>
+  </article>
+  <article class="card hadith">
+   <span class="tag">Sahih Al-Bukhari 5197</span>
+   <h3>La bienveillance</h3>
+   <p>Le Prophète ﷺ a recommandé de traiter les femmes avec bonté et bienveillance.</p>
+  </article>
+ </div>
+</section>
+
+<section class="band" id="conseils">
+ <div class="container">
+  <div class="section-title">
+   <h2>Conseils islamiques pour le mariage</h2>
+   <p>Préparer son engagement avec sérieux et sagesse.</p>
+  </div>
+  <div class="grid">
+   <article class="card"><div class="symbol">💍</div><h3>Avant le mariage</h3><p>Clarifier ses intentions, réfléchir à sa capacité d'engagement, discuter des valeurs, de la religion, des projets et des responsabilités.</p></article>
+   <article class="card"><div class="symbol">🤝</div><h3>Le choix du conjoint</h3><p>Accorder de l'importance à la foi, au caractère, à l'honnêteté, à la compatibilité et au respect mutuel.</p></article>
+   <article class="card"><div class="symbol">👪</div><h3>Les familles</h3><p>Privilégier le dialogue respectueux, la transparence et les démarches conformes aux règles religieuses.</p></article>
+   <article class="card"><div class="symbol">⚖️</div><h3>Droits et devoirs</h3><p>Étudier les responsabilités des époux, la dot, l'entretien, le respect, la justice et la protection de chacun.</p></article>
+   <article class="card"><div class="symbol">🗣️</div><h3>Communication</h3><p>Écouter sans humilier, parler avec douceur, reconnaître ses erreurs et chercher des solutions justes.</p></article>
+   <article class="card"><div class="symbol">❤️</div><h3>Vie conjugale</h3><p>Construire un foyer où l'affection, la pudeur, la confiance, la patience et la miséricorde ont leur place.</p></article>
+   <article class="card"><div class="symbol">🌙</div><h3>Spiritualité du foyer</h3><p>Encourager la prière, les invocations, l'apprentissage du Coran et les bonnes œuvres sans se juger mutuellement.</p></article>
+   <article class="card"><div class="symbol">👶</div><h3>Éducation des enfants</h3><p>Construire un environnement protecteur, affectueux et éducatif fondé sur la responsabilité des parents.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="container" id="invocations">
+ <div class="section-title">
+  <h2>🤲 Invocations</h2>
+  <p>Quelques invocations issues du Coran.</p>
+ </div>
+ <div class="grid">
+  <article class="card">
+   <span class="tag">Coran 25:74</span>
+   <div class="arabic-text">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ</div>
+   <p>« Seigneur, accorde-nous, en nos épouses et nos descendants, la joie des yeux. »</p>
+   <p class="note">Invocation pour demander une famille qui apporte la joie et la droiture.</p>
+  </article>
+  <article class="card">
+   <span class="tag">Coran 2:201</span>
+   <div class="arabic-text">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
+   <p>« Seigneur, accorde-nous une belle part ici-bas, une belle part dans l'au-delà et protège-nous du châtiment du Feu. »</p>
+  </article>
+ </div>
+</section>
+
+<section class="band" id="mariage">
+ <div class="container">
+  <div class="section-title"><h2>💍 Espace mariage halal</h2>
+   <p>Une démarche sérieuse en vue du mariage.</p>
+  </div>
+  <div class="grid">
+   <article class="card"><h3>Projet matrimonial</h3><p>Réfléchir à ses intentions, ses attentes, ses valeurs et ses responsabilités avant de s'engager.</p></article>
+   <article class="card"><h3>Fiançailles</h3><p>Comprendre les règles et les limites des échanges avant le mariage, sans confondre fiançailles et mariage.</p></article>
+   <article class="card"><h3>Accompagnement</h3><p>Préparer une démarche respectueuse, avec implication des familles et des représentants concernés.</p></article>
+  </div>
+  <div class="panel" style="margin-top:18px">
+   <h3>Créer un profil matrimonial</h3>
+   <p class="status">Le formulaire sera connecté à un système de comptes sécurisés dans la prochaine étape. Ne saisis pas ici de données personnelles.</p>
+   <a class="btn" href="#contact" style="display:inline-block;text-decoration:none">Contacter le projet</a>
+  </div>
+ </div>
+</section>
+
+<section class="container" id="familles">
+ <div class="section-title"><h2>👨‍👩‍👧 Espace familles</h2>
+  <p>Le rôle des familles dans une démarche matrimoniale.</p>
+ </div>
+ <div class="grid">
+  <article class="card"><h3>Dialogue familial</h3><p>Échanger dans le respect et éviter les pressions injustes.</p></article>
+  <article class="card"><h3>Accompagnement</h3><p>Accompagner les futurs époux dans les démarches et les préparatifs.</p></article>
+  <article class="card"><h3>Respect et protection</h3><p>Protéger la dignité, le consentement et la vie privée des personnes.</p></article>
+ </div>
+</section>
+
+<section class="band" id="contact">
+ <div class="container">
+  <div class="section-title"><h2>Contact et assistance</h2>
+   <p>Une question sur le projet Nikah Sénégal ?</p>
+  </div>
+  <div class="panel">
+   <p>Cette plateforme est en cours de développement. Les coordonnées officielles seront ajoutées après leur configuration.</p>
+   <p class="status">Ne communique pas de données sensibles sur une page publique.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <h2 style="color:var(--gold)">NIKAH SÉNÉGAL</h2>
+ <p>Foi • Mariage • Famille • Spiritualité</p>
+ <p>© <span id="year"></span> Nikah Sénégal</p>
+ <p>Les ressources religieuses sont proposées à titre éducatif. Pour les questions juridiques ou religieuses complexes, consulte des personnes qualifiées.</p>
+</footer>
+
+<script>
+const API="https://api.alquran.cloud/v1";
+const surahList=document.getElementById("surahList");
+const reader=document.getElementById("reader");
+const statusBox=document.getElementById("quranStatus");
+const search=document.getElementById("searchSurah");
+const audio=document.getElementById("audio");
+const audioStatus=document.getElementById("audioStatus");
+let allSurahs=[];
+let currentAyahs=[];
+let currentIndex=0;
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+document.getElementById("menu").addEventListener("click",()=>{
+ document.getElementById("nav").classList.toggle("open");
+});
+document.querySelectorAll("nav a").forEach(a=>{
+ a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open"));
+});
+
+function make(tag,cls,text){
+ const el=document.createElement(tag);
+ if(cls)el.className=cls;
+ if(text!==undefined)el.textContent=text;
+ return el;
+}
+
+async function loadSurahs(){
+ try{
+  const response=await fetch(API+"/surah");
+  if(!response.ok)throw new Error("Erreur réseau");
+  const result=await response.json();
+  if(result.code!==200)throw new Error("Source indisponible");
+  allSurahs=result.data;
+  statusBox.textContent=allSurahs.length+" sourates disponibles.";
+  showSurahs(allSurahs);
+ }catch(error){
+  statusBox.textContent="Impossible de charger les sourates. Vérifie ta connexion Internet et actualise la page.";
+ }
+}
+
+function showSurahs(items){
+ surahList.replaceChildren();
+ items.forEach(s=>{
+  const b=make("button","surah-btn");
+  const title=make("strong", "",s.number+". "+s.englishName);
+  const sub=make("small","",s.name+" • "+s.numberOfAyahs+" versets");
+  b.append(title,sub);
+  b.addEventListener("click",()=>loadSurah(s.number));
+  surahList.appendChild(b);
+ });
+}
+
+search.addEventListener("input",()=>{
+ const q=search.value.trim().toLowerCase();
+ showSurahs(allSurahs.filter(s=>
+  String(s.number).includes(q)||
+  s.name.toLowerCase().includes(q)||
+  s.englishName.toLowerCase().includes(q)||
+  s.englishNameTranslation.toLowerCase().includes(q)
+ ));
+});
+
+async function loadSurah(number){
+ reader.replaceChildren(make("p","status","Chargement de la sourate..."));
+ audio.pause();
+ audio.removeAttribute("src");
+ audio.load();
+ audioStatus.textContent="Préparation de la récitation...";
+ try{
+  const editions=["quran-uthmani","fr.hamidullah","ar.alafasy"];
+  const results=await Promise.all(editions.map(async edition=>{
+   const r=await fetch(API+"/surah/"+number+"/"+edition);
+   if(!r.ok)throw new Error("Chargement impossible");
+   const j=await r.json();
+   if(j.code!==200)throw new Error("Données indisponibles");
+   return j.data;
+  }));
+  const arabic=results[0],french=results[1],recitation=results[2];
+  if(!arabic.ayahs||!french.ayahs||!recitation.ayahs)throw new Error("Versets indisponibles");
+  currentAyahs=arabic.ayahs.map((a,i)=>({
+   number:a.numberInSurah,
+   arabic:a.text,
+   french:french.ayahs[i].text,
+   audio:recitation.ayahs[i].audio
+  }));
+  currentIndex=0;
+  renderReader(arabic,french);
+  audioStatus.textContent="Sourate chargée. Appuie sur Écouter sous un verset.";
+ }catch(error){
+  reader.replaceChildren(make("p","status","Erreur de chargement. Réessaie avec une connexion Internet."));
+  audioStatus.textContent="Audio indisponible pour le moment.";
+ }
+}
+
+function renderReader(arabic,french){
+ reader.replaceChildren();
+ const heading=make("h3","",arabic.englishName+" — "+arabic.name);
+ heading.style.color="var(--green)";
+ const info=make("p","status",arabic.englishNameTranslation+" • "+arabic.numberOfAyahs+" versets");
+ reader.append(heading,info);
+ currentAyahs.forEach((a,i)=>{
+  const block=make("article","ayah");
+  block.append(make("span","ayah-number","Verset "+a.number));
+  block.append(make("div","arabic-text",a.arabic));
+  block.append(make("p","translation",a.french));
+  const play=make("button","play","▶ Écouter ce verset");
+  play.addEventListener("click",()=>playAyah(i));
+  block.append(play);
+  reader.append(block);
+ });
+}
+
+function playAyah(index){
+ const ayah=currentAyahs[index];
+ if(!ayah||!ayah.audio){
+  audioStatus.textContent="Récitation non disponible pour ce verset.";
+  return;
+ }
+ currentIndex=index;
+ audio.src=ayah.audio;
+ audio.load();
+ audio.play().then(()=>{
+  audioStatus.textContent="Lecture du verset "+ayah.number;
+ }).catch(()=>{
+  audioStatus.textContent="Appuie sur Lecture dans le lecteur audio.";
+ });
+}
+
+audio.addEventListener("ended",()=>{
+ if(currentIndex+1<currentAyahs.length){
+  playAyah(currentIndex+1);
+ }else{
+  audioStatus.textContent="Fin de la récitation de cette sourate.";
+ }
+});
+
+loadSurahs();
+</script>
+</body>
+  </html>
+  
